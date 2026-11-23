@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-16",
-  "method": "Weekly triage-driven refresh (Nov 16, 2026) using web search against museum sites and listings press; direct page fetches were blocked for every museum site tried, so dates were cross-checked across multiple search sources. Dropped six closed shows: Women of the Wiener Werkstätte, Octopus & Others, Anicka Yi at Storm King, Ali Banisadr at the AKG, The Land of Chocolate Sprinkles, and the Patricia Massey Momentum Award show. Re-confirmed closing dates and marked final weeks for Iris van Herpen, American Icon, Sky Hopinka, Saodat Ismailova, Kindred, the Venice Biennale, and Daitokuji; confirmed the Jesús Soto and Van Eyck openings. Added Diedrick Brackens (BMA) and Somewhere Over the Rainbow of Row Homes (UMBC CADVC) for under-target Baltimore, and Something Sinister (Burchfield Penney) for Buffalo. Skipped for conflicting or unconfirmed end dates: Jerrell Gibbs at the BMA, the Whitney's artport, and the Renwick's Handwork; a same-day follow-up pass added Museumkaart access to the Stadsarchief show (museum.nl lists the pass as valid) and left Diedrick Brackens without free access because the BMA site blocked fetches and its ticketing could not be confirmed.",
+  "updated": "2026-11-23",
+  "method": "Weekly triage-driven refresh (Nov 23, 2026) using web search against museum sites and listings press, with spot fetches of official pages where allowed (the BMA site returned 403). Dropped two closed shows, Kindred at the Burchfield Penney and the Venice Biennale; re-confirmed closing dates for Iris van Herpen, American Icon, Sky Hopinka, Saodat Ismailova, the Louvre Renaissance show in Tokyo, Daitokuji and the UMBC group show, and confirmed MASP's Jesús Soto opening on November 27. Added Michael Armitage at Palazzo Grassi and Fucina degli Angeli at the Peggy Guggenheim Collection for under-target Venice, and BMA Celebrates MICA 200 to keep Baltimore at target once the UMBC show closes. Skipped Jerrell Gibbs at the BMA again because its end date appears only on a BMA staging site while the official schedule says spring 2027, and Lorna Simpson at Punta della Dogana, which closed November 22.",
   "exhibitions": [
     {
       "title": "Guggenheim Pop: 1960 to Now",
@@ -410,18 +410,6 @@
       "url": "https://buffaloakg.org/art/exhibitions"
     },
     {
-      "title": "Kindred: Works from the Burchfield Penney and Seneca-Iroquois National Museum Collections",
-      "artist": "Group show",
-      "venue": "Burchfield Penney Art Center",
-      "city": "Buffalo",
-      "start": "2025-12-13",
-      "end": "2026-11-22",
-      "tags": ["indigenous", "collection"],
-      "blurb": "A collaboration with the Seneca-Iroquois National Museum on how artists preserve, reinterpret, and evolve cultural practices across both collections.",
-      "note": "Final week; at the Burchfield Penney Off Center at K Art, 808 Main Street, open Thursday to Saturday 1 to 5.",
-      "url": "https://burchfieldpenney.org/exhibitions/exhibition:kindred-works-from-the-burchfield-penney-art-center-and-seneca-iroquois-national-museum-collections/"
-    },
-    {
       "title": "Willem de Kooning at Work",
       "artist": "Willem de Kooning",
       "venue": "Rijksmuseum",
@@ -731,18 +719,6 @@
       "url": "https://pinacoteca.org.br/en/"
     },
     {
-      "title": "Biennale Arte 2026: In Minor Keys",
-      "artist": "110 participants + national pavilions",
-      "venue": "Giardini & Arsenale",
-      "city": "Venice",
-      "start": "2026-05-09",
-      "end": "2026-11-22",
-      "tags": ["biennale", "survey"],
-      "blurb": "The 61st International Art Exhibition realises the late Koyo Kouoh's 'In Minor Keys' - 110 invited participants plus a hundred national pavilions across the city and Forte Marghera.",
-      "note": "Final weeks; allow two full days and comfortable shoes.",
-      "url": "https://www.labiennale.org/en/art/2026"
-    },
-    {
       "title": "No Ordinary Light: Akari at 75",
       "artist": "Isamu Noguchi",
       "venue": "The Noguchi Museum",
@@ -945,7 +921,7 @@
       "end": "2026-12-13",
       "tags": ["renaissance", "old master", "loans"],
       "blurb": "More than fifty Louvre Renaissance masterpieces, headlined by the first-ever Japan appearance of Leonardo's La Belle Ferronnière.",
-      "note": "The museum's first Louvre collection show in three years; open late Fri/Sat.",
+      "note": "Final weeks, closes December 13; date-and-time tickets required Dec 7-13, when regular advance tickets are no longer valid. Closed Tuesdays.",
       "url": "https://www.nact.jp/english/exhibition_special/2026/louvre2026/"
     },
     {
@@ -1265,7 +1241,7 @@
       "tags": ["group show", "baltimore artists"],
       "access": ["free"],
       "blurb": "An intergenerational group show of artists based in or deeply connected to Baltimore, curated by Angela N. Carroll and inspired by the narrative poetry of Nia June.",
-      "note": "Final week; artist talk November 19, 6 to 8 pm. Free admission on the UMBC campus in Catonsville.",
+      "note": "Final days, closes November 24. Free admission on the UMBC campus in Catonsville.",
       "url": "https://www.e-flux.com/announcements/6787838/somewhere-over-the-rainbow-of-row-homes-we-fly"
     },
     {
@@ -1279,6 +1255,43 @@
       "blurb": "Built around the late masterpiece The Haunted Twilight, a concentrated look at Burchfield as an uncanny visionary for whom ordinary houses, streets, and woods hum with unseen energies, with rarely seen works from the Burchfield Foundation archives.",
       "note": "Curated by Tullis Johnson; museum closed Mondays and Tuesdays.",
       "url": "https://burchfieldpenney.org/exhibitions/exhibition:something-sinister-the-strange-and-haunted-visions-of-charles-e-burchfield/"
+    },
+    {
+      "title": "The Promise of Change",
+      "artist": "Michael Armitage",
+      "venue": "Palazzo Grassi",
+      "city": "Venice",
+      "start": "2026-03-29",
+      "end": "2027-01-10",
+      "tags": ["painting", "contemporary", "solo"],
+      "blurb": "Michael Armitage's largest show to date fills Palazzo Grassi with a decade of paintings weaving East African politics, migration and myth into Western art-historical forms.",
+      "note": "Final Pinault temporary show at Palazzo Grassi before it becomes the collection's permanent home in 2027; closed Tuesdays.",
+      "url": "https://www.pinaultcollection.com/palazzograssi/en/node/1178"
+    },
+    {
+      "title": "Fucina degli Angeli: Peggy Guggenheim and 20th-Century Artistic Glass",
+      "artist": "Egidio Costantini with Picasso, Max Ernst, Arp, Cocteau, and others",
+      "venue": "Peggy Guggenheim Collection",
+      "city": "Venice",
+      "start": "2026-11-14",
+      "end": "2027-03-29",
+      "tags": ["glass", "design", "modernism"],
+      "blurb": "More than a hundred Murano glass works, drawings and documents trace Egidio Costantini's Fucina degli Angeli, the workshop where Peggy Guggenheim's artist circle translated their designs into glass.",
+      "note": "Curated by Cristina Beltrami; the first show devoted to the Fucina since 1992. The museum is closed Tuesdays.",
+      "url": "https://www.guggenheim-venice.it/en/whats-on/exhibitions/fucina-degli-angeli-peggy-guggenheim-and-20th-century-artistic-glass/"
+    },
+    {
+      "title": "BMA Celebrates MICA 200",
+      "artist": "MICA-affiliated artists from the BMA collection",
+      "venue": "Baltimore Museum of Art",
+      "city": "Baltimore",
+      "start": "2026-05-17",
+      "end": "2027-01-03",
+      "tags": ["group show", "baltimore artists", "collection"],
+      "access": ["free"],
+      "blurb": "Marking the Maryland Institute College of Art's bicentennial, the BMA draws on its own collection for a presentation of artists who studied or taught at MICA.",
+      "note": "Contemporary Wing; free general admission.",
+      "url": "https://www.mica.edu/events-exhibitions/current-upcoming-exhibitions/details/bma-celebrates-mica-200/"
     }
   ]
 }
