@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-23",
-  "method": "Weekly triage-driven refresh (Nov 23, 2026) using web search against museum sites and listings press, with spot fetches of official pages where allowed (the BMA site returned 403). Dropped two closed shows, Kindred at the Burchfield Penney and the Venice Biennale; re-confirmed closing dates for Iris van Herpen, American Icon, Sky Hopinka, Saodat Ismailova, the Louvre Renaissance show in Tokyo, Daitokuji and the UMBC group show, and confirmed MASP's Jesús Soto opening on November 27. Added Michael Armitage at Palazzo Grassi and Fucina degli Angeli at the Peggy Guggenheim Collection for under-target Venice, and BMA Celebrates MICA 200 to keep Baltimore at target once the UMBC show closes. Skipped Jerrell Gibbs at the BMA again because its end date appears only on a BMA staging site while the official schedule says spring 2027, and Lorna Simpson at Punta della Dogana, which closed November 22.",
+  "updated": "2026-11-30",
+  "method": "Weekly triage-driven refresh (Nov 30, 2026) using web search against museum sites and listings press, with fetches of official pages where allowed (the BMA and NGA sites returned 403, so NGA details were taken from its indexed press release and exhibition pages). Dropped two closed shows, Saodat Ismailova at the National Museum of Asian Art and the UMBC group show, and re-confirmed closing dates for Iris van Herpen, American Icon, Sky Hopinka, Daitokuji and the Louvre Renaissance show in Tokyo. Added Tinker Tinker: Printmakers at Work at the NGA (opens Dec 19) and, at the Buffalo AKG, Alex Da Corte: The Party (opens Dec 11) and the collection show The Light in the Window. Skipped Hals-Rembrandt because it is in Haarlem, not Amsterdam, and left Diedrick Brackens at the BMA unchanged without a free tag because neither its ticketing nor a conflicting date range on a BMA staging site could be verified.",
   "exhibitions": [
     {
       "title": "Guggenheim Pop: 1960 to Now",
@@ -168,7 +168,7 @@
       "tags": ["american", "survey"],
       "access": ["free"],
       "blurb": "More than thirty works from the National Gallery's collection trace how artists have saluted, reworked, and interrogated the flag.",
-      "note": "Final weeks; East Building Concourse; free, no passes.",
+      "note": "Final weeks, closes December 6; East Building; free, no passes.",
       "url": "https://www.nga.gov/exhibitions/american-icon-us-flag-art"
     },
     {
@@ -181,7 +181,7 @@
       "tags": ["film", "photography", "indigenous"],
       "access": ["free"],
       "blurb": "Through photographs, poems, and film, Hopinka connects family, language, place, and lived Indigenous experience.",
-      "note": "Final weeks; West Building, Ground Floor, Gallery G22; free.",
+      "note": "Final weeks, closes December 6; West Building; free.",
       "url": "https://www.nga.gov/exhibitions/sky-hopinka"
     },
     {
@@ -235,19 +235,6 @@
       "blurb": "Portraits and objects celebrate the inventors tied to the Portrait Gallery's historic home, once the United States Patent Office building.",
       "note": "First Floor East galleries; free.",
       "url": "https://npg.si.edu/whats-on/current-exhibitions"
-    },
-    {
-      "title": "Saodat Ismailova: Melted into the Sun",
-      "artist": "Saodat Ismailova",
-      "venue": "National Museum of Asian Art",
-      "city": "Washington, DC",
-      "start": "2026-06-13",
-      "end": "2026-11-29",
-      "tags": ["film", "installation"],
-      "access": ["free"],
-      "blurb": "The Uzbek artist's first major US museum presentation weaves film and installation around Central Asian myth, memory, and landscape.",
-      "note": "Final weeks, closes November 29; Arthur M. Sackler Gallery, Gallery 28; free.",
-      "url": "https://asia.si.edu/whats-on/exhibitions/saodat-ismailova-melted-into-the-sun/"
     },
     {
       "title": "From the Louvre: Masterpieces of Islamic Art",
@@ -1094,7 +1081,7 @@
       "end": "2026-12-06",
       "tags": ["Zen", "Japanese art", "national treasures", "tea culture"],
       "blurb": "Marking the Kyoto temple's 700th anniversary, the first Daitokuji exhibition in Tokyo in 41 years gathers National Treasures including Muqi's Guanyin, Monkeys, and Crane and a recreated interior of the temple's Sanmon gate.",
-      "note": "Final weeks; in the Heiseikan, second rotation on view Nov 10 to Dec 6. Closed Mondays.",
+      "note": "Final weeks, closes December 6; in the Heiseikan, second rotation on view Nov 10 to Dec 6. Closed Mondays.",
       "url": "https://www.tnm.jp/"
     },
     {
@@ -1232,19 +1219,6 @@
       "url": "https://artbma.org/exhibition/diedrick-brackens-lights-at-the-end-of-the-world/"
     },
     {
-      "title": "Somewhere Over the Rainbow of Row Homes, We Fly",
-      "artist": "Kelvin Bulluck, Ada Pinkston, Ernest Shaw, Shan Wallace, and others",
-      "venue": "UMBC Center for Art, Design and Visual Culture",
-      "city": "Baltimore",
-      "start": "2026-08-25",
-      "end": "2026-11-24",
-      "tags": ["group show", "baltimore artists"],
-      "access": ["free"],
-      "blurb": "An intergenerational group show of artists based in or deeply connected to Baltimore, curated by Angela N. Carroll and inspired by the narrative poetry of Nia June.",
-      "note": "Final days, closes November 24. Free admission on the UMBC campus in Catonsville.",
-      "url": "https://www.e-flux.com/announcements/6787838/somewhere-over-the-rainbow-of-row-homes-we-fly"
-    },
-    {
       "title": "Something Sinister: The Haunted Landscapes of Charles E. Burchfield",
       "artist": "Charles E. Burchfield",
       "venue": "Burchfield Penney Art Center",
@@ -1292,6 +1266,43 @@
       "blurb": "Marking the Maryland Institute College of Art's bicentennial, the BMA draws on its own collection for a presentation of artists who studied or taught at MICA.",
       "note": "Contemporary Wing; free general admission.",
       "url": "https://www.mica.edu/events-exhibitions/current-upcoming-exhibitions/details/bma-celebrates-mica-200/"
+    },
+    {
+      "title": "Tinker Tinker: Printmakers at Work",
+      "artist": "Group show",
+      "venue": "National Gallery of Art",
+      "city": "Washington, DC",
+      "start": "2026-12-19",
+      "end": "2027-06-13",
+      "tags": ["prints", "drawings", "old masters"],
+      "access": ["free"],
+      "blurb": "Prints, preparatory drawings, proofs and printing matrices from Rembrandt to Picasso trace how artists worked through printmaking's iterative process.",
+      "note": "Opens December 19 in the West Building, Ground Floor; free, no passes needed. A companion installation of printmaking manuals is in the NGA Library.",
+      "url": "https://www.nga.gov/exhibitions/tinker-tinker"
+    },
+    {
+      "title": "Alex Da Corte: The Party",
+      "artist": "Alex Da Corte",
+      "venue": "Buffalo AKG Art Museum",
+      "city": "Buffalo",
+      "start": "2026-12-11",
+      "end": "2027-05-03",
+      "tags": ["video art", "installation", "animation"],
+      "blurb": "The world premiere of a 90-minute stop-motion animated opera that reimagines Marisol's 1965-66 installation The Party, following twelve women at a countryside manor on the one sunny day of the year.",
+      "note": "Opens December 11 in the Hemicycle Gallery of the Wilmers Building; budget time for the full 90-minute piece.",
+      "url": "https://buffaloakg.org/art/exhibitions/alex-da-corte-party"
+    },
+    {
+      "title": "The Light in the Window",
+      "artist": "Group show",
+      "venue": "Buffalo AKG Art Museum",
+      "city": "Buffalo",
+      "start": "2026-10-30",
+      "end": "2027-05-09",
+      "tags": ["contemporary", "collection", "home"],
+      "blurb": "A collection show on home, belonging, displacement and memory, with Do Ho Suh, Rachel Whiteread, Candida Höfer, Jennifer Packer and Danh Võ among many others.",
+      "note": "Floor 3 of the Gundlach Building; drawn almost entirely from the museum's collection, including recent acquisitions.",
+      "url": "https://buffaloakg.org/art/exhibitions/light-window"
     }
   ]
 }
