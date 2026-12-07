@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "method": "Weekly triage-driven refresh (Nov 30, 2026) using web search against museum sites and listings press, with fetches of official pages where allowed (the BMA and NGA sites returned 403, so NGA details were taken from its indexed press release and exhibition pages). Dropped two closed shows, Saodat Ismailova at the National Museum of Asian Art and the UMBC group show, and re-confirmed closing dates for Iris van Herpen, American Icon, Sky Hopinka, Daitokuji and the Louvre Renaissance show in Tokyo. Added Tinker Tinker: Printmakers at Work at the NGA (opens Dec 19) and, at the Buffalo AKG, Alex Da Corte: The Party (opens Dec 11) and the collection show The Light in the Window. Skipped Hals-Rembrandt because it is in Haarlem, not Amsterdam, and left Diedrick Brackens at the BMA unchanged without a free tag because neither its ticketing nor a conflicting date range on a BMA staging site could be verified.",
+  "updated": "2026-12-07",
+  "method": "Weekly triage-driven refresh (Dec 7, 2026) using web search against museum sites and listings press, with fetches of official pages where allowed (nga.gov returned 403, so Tinker Tinker was re-confirmed from NGA's indexed press release and October 30 checklist). Dropped four shows that closed December 6: Iris van Herpen at the Brooklyn Museum, American Icon and Sky Hopinka at the NGA, and Daitokuji at the Tokyo National Museum. Re-confirmed the closing dates of Koo Jeong A at Leeum (Dec 27) and the Louvre Renaissance show in Tokyo (Dec 13), and the openings of Tinker Tinker (Dec 19) and Alex Da Corte at the Buffalo AKG (Dec 11). Added The Tale of Genji at the Tokyo National Museum (opens Jan 19); no city was under target, and the Van Gogh Museum's Eva Gonzalès retrospective (opens Feb 12) was left for a later run as it falls just outside the eight-week window. Diedrick Brackens at the BMA again stays without a free tag because its ticketing still could not be verified.",
   "exhibitions": [
     {
       "title": "Guggenheim Pop: 1960 to Now",
@@ -37,18 +37,6 @@
       "blurb": "The first major survey of Teddy Sandoval (1949-1995), a Los Angeles artist whose ceramics, mail art, and painting probed gender and identity with humor and political nerve.",
       "note": "Traveled from the Williams College Museum of Art.",
       "url": "https://elmuseo.org/exhibitions/"
-    },
-    {
-      "title": "Iris van Herpen: Sculpting the Senses",
-      "artist": "Iris van Herpen",
-      "venue": "Brooklyn Museum",
-      "city": "New York",
-      "start": "2026-05-16",
-      "end": "2026-12-06",
-      "tags": ["fashion", "design"],
-      "blurb": "The North American debut of this retrospective gathers more than 140 haute couture creations by the Dutch designer alongside the scientific and artistic references that inspired them.",
-      "note": "Final weeks, closes December 6; separately ticketed, timed entry recommended.",
-      "url": "https://www.brooklynmuseum.org/exhibitions/iris-van-herpen"
     },
     {
       "title": "Art of Manga",
@@ -157,32 +145,6 @@
       "blurb": "Brancusi's sculpture seen through the lens of his Paris studio, with rarely lent works from the Centre Pompidou joining MoMA's deep holdings.",
       "note": "Special exhibition ticket required.",
       "url": "https://press.moma.org/exhibition/brancusi-the-artist-and-his-studio/"
-    },
-    {
-      "title": "American Icon: The US Flag in Art",
-      "artist": "Jasper Johns, Gordon Parks, Juan Sánchez, and others",
-      "venue": "National Gallery of Art",
-      "city": "Washington, DC",
-      "start": "2026-06-06",
-      "end": "2026-12-06",
-      "tags": ["american", "survey"],
-      "access": ["free"],
-      "blurb": "More than thirty works from the National Gallery's collection trace how artists have saluted, reworked, and interrogated the flag.",
-      "note": "Final weeks, closes December 6; East Building; free, no passes.",
-      "url": "https://www.nga.gov/exhibitions/american-icon-us-flag-art"
-    },
-    {
-      "title": "Sky Hopinka: Kicking the Clouds",
-      "artist": "Sky Hopinka",
-      "venue": "National Gallery of Art",
-      "city": "Washington, DC",
-      "start": "2026-04-11",
-      "end": "2026-12-06",
-      "tags": ["film", "photography", "indigenous"],
-      "access": ["free"],
-      "blurb": "Through photographs, poems, and film, Hopinka connects family, language, place, and lived Indigenous experience.",
-      "note": "Final weeks, closes December 6; West Building; free.",
-      "url": "https://www.nga.gov/exhibitions/sky-hopinka"
     },
     {
       "title": "Adam Pendleton: Love, Queen",
@@ -666,7 +628,7 @@
       "end": "2026-12-27",
       "tags": ["installation", "conceptual"],
       "blurb": "The largest Korean survey of Koo Jeong A - around thirty-five works from the early 1990s to new commissions, spilling from gallery M2 into the lobby and the traditional-art galleries.",
-      "note": "Opened during Seoul Art Week.",
+      "note": "Final weeks, closes December 27. Opened during Seoul Art Week; admission 18,000 won.",
       "url": "https://www.leeum.org/"
     },
     {
@@ -908,7 +870,7 @@
       "end": "2026-12-13",
       "tags": ["renaissance", "old master", "loans"],
       "blurb": "More than fifty Louvre Renaissance masterpieces, headlined by the first-ever Japan appearance of Leonardo's La Belle Ferronnière.",
-      "note": "Final weeks, closes December 13; date-and-time tickets required Dec 7-13, when regular advance tickets are no longer valid. Closed Tuesdays.",
+      "note": "Final week, closes December 13; date-and-time tickets required Dec 7-13, when regular advance tickets are no longer valid. Open Tuesday Dec 8 and until 8 pm Dec 7-12.",
       "url": "https://www.nact.jp/english/exhibition_special/2026/louvre2026/"
     },
     {
@@ -1071,18 +1033,6 @@
       "blurb": "The Costume Institute's spring show pairs garments with nearly 400 objects from across The Met to explore the dressed body in art, and inaugurates the new Condé M. Nast Galleries off the Great Hall.",
       "note": "Included with Met admission; expect crowds on weekends.",
       "url": "https://www.metmuseum.org/press-releases/costume-institute-spring-2026"
-    },
-    {
-      "title": "Daitokuji: A Zen Temple Beyond Compare",
-      "artist": "Treasures of Daitokuji, including Muqi and a yohen tenmoku tea bowl",
-      "venue": "Tokyo National Museum",
-      "city": "Tokyo",
-      "start": "2026-10-14",
-      "end": "2026-12-06",
-      "tags": ["Zen", "Japanese art", "national treasures", "tea culture"],
-      "blurb": "Marking the Kyoto temple's 700th anniversary, the first Daitokuji exhibition in Tokyo in 41 years gathers National Treasures including Muqi's Guanyin, Monkeys, and Crane and a recreated interior of the temple's Sanmon gate.",
-      "note": "Final weeks, closes December 6; in the Heiseikan, second rotation on view Nov 10 to Dec 6. Closed Mondays.",
-      "url": "https://www.tnm.jp/"
     },
     {
       "title": "Heavenly Horses: Masterpieces from the Palace Museum",
@@ -1303,6 +1253,18 @@
       "blurb": "A collection show on home, belonging, displacement and memory, with Do Ho Suh, Rachel Whiteread, Candida Höfer, Jennifer Packer and Danh Võ among many others.",
       "note": "Floor 3 of the Gundlach Building; drawn almost entirely from the museum's collection, including recent acquisitions.",
       "url": "https://buffaloakg.org/art/exhibitions/light-window"
+    },
+    {
+      "title": "The Tale of Genji: Radiant Culture of the Japanese Imperial Court",
+      "artist": "Group show",
+      "venue": "Tokyo National Museum",
+      "city": "Tokyo",
+      "start": "2027-01-19",
+      "end": "2027-03-14",
+      "tags": ["Japanese art", "national treasures", "painting", "ukiyo-e"],
+      "blurb": "The museum's first large-scale exhibition on the classic novel, arriving from Kyoto with the National Treasure Tale of Genji Picture Scrolls, Muromachi-period screens and, for Tokyo, ukiyo-e prints of Genji beauties.",
+      "note": "Opens January 19 in the Heiseikan; works rotate during the run. Closed Mondays (open Feb 22); open until 8 pm Fridays and Saturdays.",
+      "url": "https://genjiten.jp/"
     }
   ]
 }
