@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "method": "Weekly triage-driven refresh (Dec 14, 2026) using web search against museum sites and listings press; artbma.org, thewalters.org, hirshhorn.si.edu, nga.gov and asiasociety.org blocked direct fetches, so those entries were confirmed from indexed official pages and press. Dropped the Louvre Renaissance show at the National Art Center, Tokyo (closed Dec 13) and Affinités at the Louvre, whose official page now gives an end date of Dec 6 rather than Dec 31. Re-confirmed the closing dates of the shows ending by early January and marked them final weeks; Raúl de Nieves at the BMA was moved to Dec 31, the date on the BMA's exhibition page, with a note that an earlier BMA schedule said Jan 3. Confirmed the openings of Tinker Tinker at the NGA (Dec 19) and The Tale of Genji in Tokyo (Jan 19), and added the Van Gogh Museum's Eva Gonzalès retrospective (Feb 12 to Jun 20). No city was under target; January openings at the Met and Whitney were skipped because New York is already above target, and a Walters show opened Dec 9 was skipped because its end date could not be verified.",
+  "updated": "2026-12-21",
+  "method": "Weekly triage-driven refresh (Dec 21, 2026) using web search against museum sites and listings press; artbma.org, thewalters.org, nga.gov, hirshhorn.si.edu, elmuseo.org, asiasociety.org, metmuseum.org, serpentinegalleries.org and foam.org blocked direct fetches, so those entries were confirmed from indexed official pages and press. No shows had closed; the closing dates of all 18 shows ending by mid-January were re-confirmed unchanged and marked final weeks, and the openings of The Tale of Genji in Tokyo and Eva Gonzalès in Amsterdam still stand. Added six verified upcoming shows: Drawing! at the Rijksmuseum, the Jakuchū opening exhibition at the Sannomaru Shozokan, Schatten Reich at the Neue Nationalgalerie, two MICA gallery shows in Baltimore, and Amid/In WNY at Hallwalls. Skipped the Walters' Dec 9 openings and Foam's Lisetta Carmi show (end dates unverifiable), a reported two-week extension of Kusama at the Stedelijk (not on the museum's own page), and new New York, London and Paris openings because those cities are above target. Raúl de Nieves at the BMA stays at Dec 31 per the BMA exhibition page, though an older BMA schedule said Jan 3.",
   "exhibitions": [
     {
       "title": "Guggenheim Pop: 1960 to Now",
@@ -11,7 +11,7 @@
       "end": "2027-01-10",
       "tags": ["pop art", "collection", "contemporary"],
       "blurb": "Pop art from the Guggenheim's collection spirals up the rotunda alongside a Kusama Infinity Mirror Room and recent acquisitions that interrogate Pop's legacy.",
-      "note": "The rotunda now holds Taryn Simon's installation; the Pop galleries stay open.",
+      "note": "Final weeks, closes January 10. The rotunda now holds Taryn Simon's installation; the Pop galleries stay open.",
       "url": "https://www.guggenheim.org/exhibition/guggenheim-pop"
     },
     {
@@ -35,7 +35,7 @@
       "end": "2027-01-10",
       "tags": ["chicano art", "queer art", "mail art"],
       "blurb": "The first major survey of Teddy Sandoval (1949-1995), a Los Angeles artist whose ceramics, mail art, and painting probed gender and identity with humor and political nerve.",
-      "note": "Traveled from the Williams College Museum of Art.",
+      "note": "Final weeks, closes January 10. Traveled from the Williams College Museum of Art.",
       "url": "https://elmuseo.org/exhibitions/"
     },
     {
@@ -95,8 +95,8 @@
       "end": "2027-01-10",
       "tags": ["self-taught", "works on paper", "visionary"],
       "blurb": "The visionary North Carolina artist returns to the Whitney more than fifty years after it organized her first solo show, with densely patterned drawings of a paradise garden.",
-      "note": "Eighth-floor galleries.",
-      "url": "https://whitney.org/exhibitions"
+      "note": "Final weeks, closes January 10. Eighth-floor galleries.",
+      "url": "https://whitney.org/exhibitions/the-lost-world"
     },
     {
       "title": "Coumba Samba: Stars and Stripes",
@@ -319,8 +319,8 @@
       "end": "2027-01-10",
       "tags": ["sculpture", "design"],
       "blurb": "Sculpture and design by two generations of Japanese American artists, from Noguchi's lamps and playgrounds to Asawa's looped-wire forms.",
-      "note": "Roberts Gallery.",
-      "url": "https://www.barnesfoundation.org/whats-on/exhibitions"
+      "note": "Final weeks, closes January 10. Roberts Gallery.",
+      "url": "https://www.barnesfoundation.org/exhibitions/noguchi-to-asawa-designing-postwar-america"
     },
     {
       "title": "Marcel Duchamp",
@@ -407,7 +407,7 @@
       "tags": ["painting", "aestheticism"],
       "access": ["museumkaart"],
       "blurb": "The first retrospective in the Netherlands of the American expatriate who argued that a picture should evoke a mood, not tell a story.",
-      "note": "Timed entry - book the museum slot well ahead.",
+      "note": "Final weeks, closes January 10. Timed entry - book the museum slot well ahead.",
       "url": "https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions"
     },
     {
@@ -580,7 +580,7 @@
       "end": "2027-01-10",
       "tags": ["design", "family"],
       "blurb": "Twenty-one interactive stations built around everyday actions, adapted for Hong Kong from the viral Japanese children's design TV program.",
-      "note": "Good for visiting with kids.",
+      "note": "Final weeks, closes January 10. Good for visiting with kids.",
       "url": "https://www.mplus.org.hk/en/exhibitions/design-ah-experience-the-wonder-of-everyday-design/"
     },
     {
@@ -676,8 +676,8 @@
       "end": "2027-01-11",
       "tags": ["collection", "german and austrian art"],
       "blurb": "The museum reopens its Fifth Avenue home after summer upgrades with a celebration of its first 25 years, anchored by Klimt's Portrait of Adele Bloch-Bauer I.",
-      "note": "Café Sabarsky and the shop resume regular hours Oct 1; galleries reopen Nov 12.",
-      "url": "https://www.neuegalerie.org/exhibitions"
+      "note": "Final weeks, closes January 11. Café Sabarsky is open alongside the galleries.",
+      "url": "https://www.neuegalerie.org/exhibitions/25thanniversary"
     },
     {
       "title": "Flaunt: When Appearance Speaks",
@@ -774,7 +774,7 @@
       "tags": ["installation", "painting"],
       "access": ["free"],
       "blurb": "Ringing bells and thermochromatic paintings that shift colour with heat and light turn the Serpentine's galleries into a giant instrument.",
-      "note": "Free admission, Kensington Gardens.",
+      "note": "Final weeks, closes January 10. Free admission, Kensington Gardens.",
       "url": "https://www.serpentinegalleries.org/whats-on/"
     },
     {
@@ -858,7 +858,7 @@
       "end": "2027-01-10",
       "tags": ["old master", "loans", "european art"],
       "blurb": "A survey of European painting drawn from the Cincinnati Art Museum's holdings, on rare loan to Tokyo.",
-      "note": "Ueno Park museum district; easy to pair with the Tokyo National Museum.",
+      "note": "Final weeks, closes January 10. Ueno Park museum district; easy to pair with the Tokyo National Museum.",
       "url": "https://www.nact.jp/english/artcommons/user/search_venue?gallery=1738"
     },
     {
@@ -1007,7 +1007,7 @@
       "end": "2027-01-10",
       "tags": ["fashion", "costume", "collection"],
       "blurb": "The Costume Institute's spring show pairs garments with nearly 400 objects from across The Met to explore the dressed body in art, and inaugurates the new Condé M. Nast Galleries off the Great Hall.",
-      "note": "Included with Met admission; expect crowds on weekends.",
+      "note": "Final weeks, closes January 10. Included with Met admission; expect crowds on weekends.",
       "url": "https://www.metmuseum.org/press-releases/costume-institute-spring-2026"
     },
     {
@@ -1165,7 +1165,7 @@
       "end": "2027-01-10",
       "tags": ["painting", "contemporary", "solo"],
       "blurb": "Michael Armitage's largest show to date fills Palazzo Grassi with a decade of paintings weaving East African politics, migration and myth into Western art-historical forms.",
-      "note": "Final Pinault temporary show at Palazzo Grassi before it becomes the collection's permanent home in 2027; closed Tuesdays.",
+      "note": "Final weeks, closes January 10. Final Pinault temporary show at Palazzo Grassi before it becomes the collection's permanent home in 2027; closed Tuesdays.",
       "url": "https://www.pinaultcollection.com/palazzograssi/en/node/1178"
     },
     {
@@ -1253,7 +1253,82 @@
       "access": ["museumkaart"],
       "blurb": "The first-ever retrospective of Eva Gonzalès (1847-1883), Manet's only formal pupil, co-organised with the Petit Palais in Paris and bringing together paintings, pastels and prints.",
       "note": "Opens February 12, after its Paris run at the Petit Palais.",
-      "url": "https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions"
+      "url": "https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/eva-gonzales"
+    },
+    {
+      "title": "Drawing!",
+      "artist": "Group exhibition",
+      "venue": "Rijksmuseum",
+      "city": "Amsterdam",
+      "start": "2027-02-12",
+      "end": "2027-05-23",
+      "tags": ["drawing", "dutch golden age", "old masters"],
+      "access": ["museumkaart"],
+      "blurb": "More than 100 rarely shown drawings by Goltzius, De Gheyn II, Bloemaert and their circle trace the revolution in Dutch drawing around 1600; co-organised with the Morgan Library & Museum.",
+      "note": "Opens February 12. Free for 18 and under; book a timed slot ahead.",
+      "url": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/draw"
+    },
+    {
+      "title": "Sacred Garden of Birds and Flowers: Itō Jakuchū's Colorful Realm of Living Beings and Painting in Kyoto",
+      "artist": "Itō Jakuchū",
+      "venue": "The Museum of the Imperial Collections, Sannomaru Shozokan",
+      "city": "Tokyo",
+      "start": "2027-02-04",
+      "end": "2027-03-14",
+      "tags": ["painting", "edo period", "national treasure"],
+      "blurb": "The museum's grand-opening special exhibition shows all 30 scrolls of Jakuchū's National Treasure Colorful Realm of Living Beings together, alongside other Kyoto painting.",
+      "note": "Opens February 4. Advance timed tickets only (3,000 yen), no same-day sales; closed Mondays and Feb 23; works rotate.",
+      "url": "https://shozokan.nich.go.jp/feature/grand-opening/jakuchu/english.html"
+    },
+    {
+      "title": "Schatten Reich. Die andere deutsche Kunst 1933-1945",
+      "artist": "Group exhibition",
+      "venue": "Neue Nationalgalerie",
+      "city": "Berlin",
+      "start": "2027-01-29",
+      "end": "2027-05-02",
+      "tags": ["modernism", "abstraction", "history"],
+      "blurb": "A survey of abstract art made in Nazi Germany and in exile between 1933 and 1945 by artists including Baumeister, Mammen, Jawlensky, Schwitters and Klee, despite official condemnation.",
+      "note": "Opens January 29. At the Kulturforum alongside the Cattelan show; closed Mondays.",
+      "url": "https://www.smb.museum/ausstellungen/detail/schatten-reich/"
+    },
+    {
+      "title": "Celebrating 250 Years: A Journey Through America with Robert Freimark",
+      "artist": "Robert Freimark",
+      "venue": "MICA Riggs & Leidy Galleries",
+      "city": "Baltimore",
+      "start": "2027-01-08",
+      "end": "2027-02-09",
+      "tags": ["printmaking", "abstraction", "america 250"],
+      "access": ["free"],
+      "blurb": "Fifty abstract screen prints made between 1960 and 1968, one for each U.S. state, shown for the 250th anniversary of the Declaration of Independence.",
+      "note": "Opens January 8 in the Lazarus Center. Free; sign in at the front desk, and on weekends visitors need a MICA ID holder to enter.",
+      "url": "https://www.mica.edu/events-exhibitions/current-upcoming-exhibitions/details/celebrating-250-years-a-journey-through-america-with-robert-freimark/"
+    },
+    {
+      "title": "Make Believe: Works by Victoria Dugger",
+      "artist": "Victoria Dugger",
+      "venue": "MICA Pinkard Gallery",
+      "city": "Baltimore",
+      "start": "2027-01-15",
+      "end": "2027-03-31",
+      "tags": ["painting", "contemporary", "solo"],
+      "access": ["free"],
+      "blurb": "The Maryland premiere of Dugger's paintings, which look at identity, disability and Southern heritage through a reimagined Southern Gothic lens.",
+      "note": "Opens January 15 in the Bunting Center. Free; sign in at the front desk, and on weekends visitors need a MICA ID holder to enter.",
+      "url": "https://www.mica.edu/events-exhibitions/current-upcoming-exhibitions/details/make-believe-works-by-victoria-dugger/"
+    },
+    {
+      "title": "Amid/In WNY",
+      "artist": "Western New York artists",
+      "venue": "Hallwalls Contemporary Arts Center",
+      "city": "Buffalo",
+      "start": "2027-01-15",
+      "end": "2027-02-26",
+      "tags": ["group show", "regional", "contemporary"],
+      "blurb": "The 14th edition of Hallwalls' survey of current art by Western New York artists, curated by Kyle Butler and Rebecca Wing from nearly 300 studio visits.",
+      "note": "Opens January 15 with an evening reception.",
+      "url": "https://www.hallwalls.org/visual/6817.html"
     }
   ]
 }
