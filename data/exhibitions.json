@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "method": "Weekly triage-driven refresh (Dec 21, 2026) using web search against museum sites and listings press; artbma.org, thewalters.org, nga.gov, hirshhorn.si.edu, elmuseo.org, asiasociety.org, metmuseum.org, serpentinegalleries.org and foam.org blocked direct fetches, so those entries were confirmed from indexed official pages and press. No shows had closed; the closing dates of all 18 shows ending by mid-January were re-confirmed unchanged and marked final weeks, and the openings of The Tale of Genji in Tokyo and Eva Gonzalès in Amsterdam still stand. Added six verified upcoming shows: Drawing! at the Rijksmuseum, the Jakuchū opening exhibition at the Sannomaru Shozokan, Schatten Reich at the Neue Nationalgalerie, two MICA gallery shows in Baltimore, and Amid/In WNY at Hallwalls. Skipped the Walters' Dec 9 openings and Foam's Lisetta Carmi show (end dates unverifiable), a reported two-week extension of Kusama at the Stedelijk (not on the museum's own page), and new New York, London and Paris openings because those cities are above target. Raúl de Nieves at the BMA stays at Dec 31 per the BMA exhibition page, though an older BMA schedule said Jan 3.",
+  "updated": "2026-12-28",
+  "method": "Weekly triage-driven refresh (Dec 28, 2026) using web search against museum sites and listings press; frick.org returned errors and the Stedelijk and Rijksmuseum listing pages could not be fetched, so those dates were confirmed from indexed official pages and press. Dropped Koo Jeong A at Leeum, which closed Dec 27, and re-confirmed the closing dates of the ten shows newly inside three weeks, marking them final weeks; Ana Mendieta's start was corrected to July 14 per Tate. Added Seulgi Lee: YOMO JOMO at SeMA in Seoul and Saya Woolfalk: Empathic Universe at the Renwick, opening Feb 26, to backfill Washington ahead of four January closings. Skipped a reported Kusama extension to Jan 31 (not on the Stedelijk's own page), an NGA opening listed by an aggregator that turned out to be a closed 2026 show, and new openings in cities already at or above target; the Frick's Siena closing stays at Jan 18 per its press materials though one Frick listing says Jan 17.",
   "exhibitions": [
     {
       "title": "Guggenheim Pop: 1960 to Now",
@@ -107,7 +107,7 @@
       "end": "2027-01-18",
       "tags": ["installation", "contemporary"],
       "blurb": "The first solo museum presentation of the Senegalese American artist is an immersive installation examining nuclear power and the African resource extraction that fed it.",
-      "note": "First-floor gallery, free with the lobby.",
+      "note": "Final weeks, closes January 18. First-floor gallery, free with the lobby.",
       "url": "https://whitney.org/exhibitions"
     },
     {
@@ -119,7 +119,7 @@
       "end": "2027-01-18",
       "tags": ["renaissance", "sculpture"],
       "blurb": "The first exhibition on Siena as a center of Renaissance bronze, bringing together some forty works, most never before shown outside Tuscany.",
-      "note": "In the newly renovated Frick's special-exhibition galleries.",
+      "note": "Final weeks, closes January 18 per the Frick's press materials, though its exhibitions listing has shown January 17, so check before a last-day visit. In the newly renovated Frick's special-exhibition galleries.",
       "url": "https://www.frick.org/exhibitions"
     },
     {
@@ -208,7 +208,7 @@
       "tags": ["islamic art", "loans"],
       "access": ["free"],
       "blurb": "Twenty-six works from the Louvre's Department of Islamic Art, from ceramics and metalwork to manuscript pages, on a rare visit to Washington.",
-      "note": "Free general admission.",
+      "note": "Final weeks, closes January 18. Free general admission.",
       "url": "https://asia.si.edu/whats-on/"
     },
     {
@@ -220,7 +220,7 @@
       "end": "2027-01-17",
       "tags": ["quilts", "craft", "african american art"],
       "blurb": "More than eighty quilts trace the Second Great Migration west, blending record-keeping, resourcefulness, and improvisation.",
-      "note": "Ticketed general admission, not free.",
+      "note": "Final weeks, closes January 17. Ticketed general admission, not free.",
       "url": "https://nmwa.org/whats-on/exhibitions/"
     },
     {
@@ -307,7 +307,7 @@
       "end": "2027-01-18",
       "tags": ["photography", "indigenous"],
       "blurb": "Eleven immersive panels layering landscape photographs over copper sheets - a commissioned meditation on America's history with Indigenous peoples, filling the Annenberg Court.",
-      "note": "Annenberg Court commission.",
+      "note": "Final weeks, closes January 18. Annenberg Court commission.",
       "url": "https://www.barnesfoundation.org/whats-on/exhibitions/sky-hopinka"
     },
     {
@@ -368,7 +368,7 @@
       "tags": ["painting", "abstract expressionism"],
       "access": ["museumkaart"],
       "blurb": "More than 120 paintings, drawings, and sculptures follow the Rotterdam-born painter's decades-long push toward a new kind of American abstraction.",
-      "note": "Philips Wing; timed entry recommended.",
+      "note": "Final weeks, closes January 17. Philips Wing; timed entry recommended.",
       "url": "https://www.rijksmuseum.nl/en/whats-on/exhibitions"
     },
     {
@@ -381,7 +381,7 @@
       "tags": ["retrospective", "immersive"],
       "access": ["museumkaart"],
       "blurb": "Seven decades of dots, nets and mirror rooms in a full retrospective - Amsterdam's big autumn ticket, worth planning a trip around.",
-      "note": "Book a timed slot for the Infinity Mirror Rooms.",
+      "note": "Final weeks, closes January 17 per the Stedelijk's own page (a reported extension to January 31 is unconfirmed). Book a timed slot for the Infinity Mirror Rooms.",
       "url": "https://www.stedelijk.nl/en/exhibitions/yayoi-kusama-en"
     },
     {
@@ -480,11 +480,11 @@
       "artist": "Ana Mendieta",
       "venue": "Tate Modern",
       "city": "London",
-      "start": "2026-07-15",
+      "start": "2026-07-14",
       "end": "2027-01-17",
       "tags": ["performance", "film"],
       "blurb": "Her first comprehensive UK exhibition in over a decade: over 150 works including the iconic Silueta series, newly remastered films, early paintings and late sculpture.",
-      "note": "First UK survey in over a decade.",
+      "note": "Final weeks, closes January 17. First UK survey in over a decade.",
       "url": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta"
     },
     {
@@ -606,18 +606,6 @@
       "blurb": "The artist's largest exhibition to date - more than 500 drawings, sculptures, videos and installations mapping four decades of home, memory and migration.",
       "note": "The Genesis Exhibition; a homecoming after Walk the House at Tate Modern.",
       "url": "https://www.mmca.go.kr/eng/"
-    },
-    {
-      "title": "Koo Jeong A: OUSSSMOS",
-      "artist": "Koo Jeong A",
-      "venue": "Leeum Museum of Art",
-      "city": "Seoul",
-      "start": "2026-09-05",
-      "end": "2026-12-27",
-      "tags": ["installation", "conceptual"],
-      "blurb": "The largest Korean survey of Koo Jeong A - around thirty-five works from the early 1990s to new commissions, spilling from gallery M2 into the lobby and the traditional-art galleries.",
-      "note": "Final weeks, closes December 27. Opened during Seoul Art Week; admission 18,000 won.",
-      "url": "https://www.leeum.org/"
     },
     {
       "title": "Richard Prince: Tell Me Everything",
@@ -798,7 +786,7 @@
       "end": "2027-01-17",
       "tags": ["retrospective", "performance", "film"],
       "blurb": "A comprehensive retrospective of the provocateur filmmaker and theater-maker, spanning political interventions, radical theater, and work that crossed between performance and visual art.",
-      "note": "Berlin's other major fall opening alongside the Sakamoto retrospective.",
+      "note": "Final weeks, closes January 17; closed Tuesdays. Berlin's other major fall opening alongside the Sakamoto retrospective.",
       "url": "https://www.berlinerfestspiele.de/en/gropius-bau/ausstellungen/aktuell-und-vorschau"
     },
     {
@@ -1129,7 +1117,7 @@
       "end": "2027-01-17",
       "tags": ["post-impressionism", "modernism", "painting"],
       "blurb": "Cézanne's paintings in dialogue with the generations he shaped, co-produced by the GrandPalaisRmn, the Centre Pompidou, and the Musée d'Orsay.",
-      "note": "Galleries 3 and 4; book ahead for weekends.",
+      "note": "Final weeks, closes January 17. Galleries 3 and 4; closed Mondays, late opening Fridays; book ahead for weekends.",
       "url": "https://www.centrepompidou.fr/en/offer-to-professionals/press-area/cezanne-et-nous"
     },
     {
@@ -1329,6 +1317,32 @@
       "blurb": "The 14th edition of Hallwalls' survey of current art by Western New York artists, curated by Kyle Butler and Rebecca Wing from nearly 300 studio visits.",
       "note": "Opens January 15 with an evening reception.",
       "url": "https://www.hallwalls.org/visual/6817.html"
+    },
+    {
+      "title": "Saya Woolfalk: Empathic Universe",
+      "artist": "Saya Woolfalk",
+      "venue": "Renwick Gallery",
+      "city": "Washington, DC",
+      "start": "2027-02-26",
+      "end": "2028-01-02",
+      "tags": ["installation", "craft", "video"],
+      "access": ["free"],
+      "blurb": "Immersive installations of felted garments, hand-blown glass, video and digital quilt projections tell the story of the Empathics, Woolfalk's fictional society of part-plant, part-human women.",
+      "note": "Opens February 26 with a free open house (registration opens January 29); free, open daily 10 to 5:30. Third stop on a national tour.",
+      "url": "https://americanart.si.edu/exhibitions/saya-woolfalk"
+    },
+    {
+      "title": "Seulgi Lee: YOMO JOMO",
+      "artist": "Seulgi Lee",
+      "venue": "Seoul Museum of Art (SeMA)",
+      "city": "Seoul",
+      "start": "2026-11-26",
+      "end": "2027-02-28",
+      "tags": ["sculpture", "craft", "contemporary"],
+      "access": ["free"],
+      "blurb": "About seventy works from the late 1990s to new commissions, many made with traditional artisans, in the Paris-based artist's first solo show at a Korean public museum.",
+      "note": "First floor, SeMA Seosomun Main Branch; free, closed Mondays. Pair with the Lynn Hershman Leeson show upstairs.",
+      "url": "https://sema.seoul.go.kr/en/index"
     }
   ]
 }
